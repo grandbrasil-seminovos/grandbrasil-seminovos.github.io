@@ -25,7 +25,9 @@
     "/seminovos/audi-a4-2-0-tfsi-mhev-s-line-quattro-s-tronic/",
     "/seminovos/ferrari-296-gtb-3-0-v6-turbo-phev-f1-dct/",
     "/seminovos/volvo-xc90-2-0-t8-ultimate-dark-awd-hibrido/",
-    "/seminovos/mercedes-benz-cla-200-amg-line-1-3-tb-16v-aut-hib/"
+    "/seminovos/mercedes-benz-cla-200-amg-line-1-3-tb-16v-aut-hib/",
+    "/seminovos/bmw-x3-2-0-twinpower-mhev-xdrive30i-m-sport-steptronic/",
+    "/seminovos/audi-q3-2-0-40-tfsi-gasolina-sportback-performance-black-quattro-tiptronic/"
   ],
   "lojas_permitidas": [
     "BMW Vila Leopoldina",
@@ -34,5 +36,5 @@
     "MINI",
     "Land Rover"
   ],
-  "ultima_conferencia": "2026-12-02"
+  "ultima_conferencia": "2026-12-04"
 }
