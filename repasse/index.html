@@ -216,7 +216,7 @@ function anuncio(c){
   L.push("");
   L.push(c.price!=null?`*Valor: ${brl(c.price)}*`:"*Valor: consulte*");
   if(c.fipe){const o=off(c);L.push(`FIPE: ${brl(c.fipe)}${o!=null&&o>0?` (${o}% abaixo)`:""}`)}
-  if(c.web)L.push(`Anunciado a partir de: ${brl(c.web.p)}${c.web.km?` (${kmf(c.web.km)})`:""}`);
+  if(c.web&&c.price&&c.web.p>c.price)L.push(`Anunciado a partir de: ${brl(c.web.p)}${c.web.km?` (${kmf(c.web.km)})`:""}`);
   if(c.local)L.push(`Local: ${c.local}`);
   L.push("","Fotos e laudo: é só pedir.","Maycom Rebolo – Seminovos Grand Brasil","11 99119-8915","",
     "Veja este e todos os carros de repasse:",BASE+"?busca="+encodeURIComponent((modelo+" "+ano1).toLowerCase()),"",
@@ -280,7 +280,7 @@ function render(){
         <div class="foot">
           <div class="money">
             <div class="price"><small>Valor repasse</small><b>${c.price!=null?brl(c.price):"Consulte"}</b></div>
-            ${c.fipe?`<div class="fipe">FIPE ${brl(c.fipe)}${o!=null&&o>0?`<br><span class="pct">${o}% abaixo</span>`:""}${c.web?`<br><span class="web">Anunciado a partir de ${brl(c.web.p)}${c.web.km?` · ${kmf(c.web.km)}`:""}</span>${c.price&&c.web.p>c.price?`<br><span class="pct">Margem ${brl(c.web.p-c.price)}</span>`:""}`:""}</div>`:""}
+            ${c.fipe?`<div class="fipe">FIPE ${brl(c.fipe)}${o!=null&&o>0?`<br><span class="pct">${o}% abaixo</span>`:""}${c.web&&c.price&&c.web.p>c.price?`<br><span class="web">Anunciado a partir de ${brl(c.web.p)}${c.web.km?` · ${kmf(c.web.km)}`:""}</span><br><span class="pct">Margem ${brl(c.web.p-c.price)}</span>`:""}</div>`:""}
           </div>
           <div class="actions">
             <a class="btn btn-y" href="${wa(`Olá Maycom! Tenho interesse no repasse: ${ref}${c.price!=null?" ("+brl(c.price)+")":""}. Placa ${c.id}.`)}" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Tenho interesse</a>
