@@ -16,7 +16,6 @@ def fixprices(s):
     return s[:i]+json.dumps(M,ensure_ascii=False)+s[k:]
 for rel in ['index.html','seminovos/index.html']:
     s=open(os.path.join(tpl,rel)).read()
-    if rel=='index.html': s=fixprices(s)
     s=s.replace('Michele Nakano',nome).replace('Michele',primeiro).replace('Consultora de Vendas',cargo)
     s=s.replace('5511991407372','55'+tel).replace('11991407372',tel).replace('(11) 99140-7372',f1).replace('11 99140-7372',f2)
     m=re.search(r'<span>WhatsApp: <span class="num"[^>]*>'+re.escape(f1)+'</span>',s); assert m
