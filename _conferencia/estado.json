@@ -30,7 +30,8 @@
     "/seminovos/audi-q3-2-0-40-tfsi-gasolina-sportback-performance-black-quattro-tiptronic/",
     "/seminovos/porsche-718-2-0-16v-h4-gasolina-cayman-pdk/",
     "/seminovos/mini-cooper-2-0-s-16v-turbo-gasolina-4p-automatico/",
-    "/seminovos/porsche-taycan-eletrico/"
+    "/seminovos/porsche-taycan-eletrico/",
+    "/seminovos/mini-cooper-2-0-s-16v-turbo-gasolina-2p-automatico/"
   ],
   "lojas_permitidas": [
     "BMW Vila Leopoldina",
@@ -39,5 +40,5 @@
     "MINI",
     "Land Rover"
   ],
-  "ultima_conferencia": "2026-12-29"
+  "ultima_conferencia": "2026-12-30"
 }
